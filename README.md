@@ -65,7 +65,7 @@ Supports **multiple Management Domains**, **multiple VI Workload Domains** (with
 ### Windows (PowerShell)
 
 ```powershell
-cd C:\Projects\Shutdown-Startup-VCF
+cd C:\Projects\VCF-Shutdown-Startup
 python -m venv .venv
 .\.venv\Scripts\pip.exe install -r requirements.txt
 Copy-Item .env.example .env
@@ -74,7 +74,7 @@ Copy-Item .env.example .env
 ### Linux / macOS
 
 ```bash
-cd /path/to/Shutdown-Startup-VCF
+cd /path/to/VCF-Shutdown-Startup
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 cp .env.example .env
@@ -140,7 +140,7 @@ For automated scheduling (Windows Task Scheduler, cron, or automation scripts), 
 - **Exit codes:** `0` = completed, `1` = failed / cancelled / missing startup plan, `2` = invalid arguments, `130` = interrupted (`Ctrl+C`).
 
 > [!TIP]
-> **Windows Task Scheduler:** Set **Program/script** to `C:\Projects\Shutdown-Startup-VCF\.venv\Scripts\python.exe`, **Add arguments** to `gui.py --ShutdownAll` (or `gui.py --StartupAll`), and **Start in** to `C:\Projects\Shutdown-Startup-VCF`.
+> **Windows Task Scheduler:** Set **Program/script** to `C:\Projects\VCF-Shutdown-Startup\.venv\Scripts\python.exe`, **Add arguments** to `gui.py --ShutdownAll` (or `gui.py --StartupAll`), and **Start in** to `C:\Projects\Shutdown-Startup-VCF`.
 
 ## Shutdown & Startup Orders
 
