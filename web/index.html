@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VCF 9.x Shutdown &amp; Startup Manager</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-main">
+      <div>
+        <h1>VCF Shutdown &amp; Startup Manager</h1>
+        <p class="subtitle">Standalone VCF 9.1.x Installer JSON Importer, System Classifier &amp; Ordered Shutdown/Startup Orchestrator</p>
+      </div>
+      <div class="topbar-actions">
+        <div class="page-nav-groups" role="tablist" aria-label="Main Navigation">
+          <button id="navVcfImportBtn" class="page-tab active" type="button" data-page="vcf_import">Import &amp; Classify</button>
+          <button id="navVcfShutdownBtn" class="page-tab" type="button" data-page="vcf_shutdown">VCF Shutdown</button>
+          <button id="navVcfStartupBtn" class="page-tab" type="button" data-page="vcf_startup">VCF Startup</button>
+          <span class="nav-divider" aria-hidden="true"></span>
+          <button id="navSetupBtn" class="page-tab" type="button" data-page="setup">Setup</button>
+          <button id="navLogsBtn" class="page-tab" type="button" data-page="logs">Logs</button>
+        </div>
+        <span id="updatedAt" class="meta-badge">Loading...</span>
+        <button id="refreshBtn" class="btn btn-primary" type="button">Refresh</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="globalBanner" class="banner hidden"></div>
+    <section id="vcfImportPageContainer" class="vlan-page"></section>
+    <section id="vcfShutdownPageContainer" class="vlan-page hidden"></section>
+    <section id="vcfStartupPageContainer" class="vlan-page hidden"></section>
+    <section id="setupPageContainer" class="vlan-page hidden"></section>
+    <section id="logsPageContainer" class="vlan-page hidden"></section>
+  </main>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
